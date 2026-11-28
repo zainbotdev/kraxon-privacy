@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kraxon Security • Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b0b0e;
+      --card: #131318;
+      --border: #24242e;
+      --crimson: #e11d48;
+      --text: #e4e4e7;
+      --muted: #a1a1aa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--crimson);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; color: #fff; }
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 {
+      font-size: 1.15rem;
+      color: #fff;
+      margin-top: 1.75rem;
+      margin-bottom: 0.6rem;
+      border-left: 3px solid var(--crimson);
+      padding-left: 0.65rem;
+    }
+    p, li { color: var(--text); font-size: 0.96rem; margin-bottom: 0.6rem; }
+    ul { padding-left: 1.35rem; margin-bottom: 1rem; }
+    code {
+      background: #1c1c24;
+      color: #fb7185;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.88rem;
+    }
+    .footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🛡️ Kraxon Security — Privacy Policy</h1>
+    <p class="subtitle">Effective Date: November 28, 2026 • Last Updated: November 28, 2026</p>
+
+    <p>
+      This Privacy Policy explains how <strong>Kraxon Security</strong> ("the Bot", "we", "our") collects, uses,
+      and protects information when you invite or interact with Kraxon on Discord. By adding Kraxon to your
+      server or using its commands, you agree to the practices described below.
+    </p>
+
+    <h2>1. Information We Store Permanently</h2>
+    <p>Kraxon stores only the minimum Discord identifiers required to operate Anti-Nuke protection, moderation records, and server configurations:</p>
+    <ul>
+      <li><strong>Server Configuration Data:</strong> Server (Guild) IDs, Anti-Nuke toggle states, and configured log channel IDs (<code>#antinuke-logs</code>, <code>#join-leave-logs</code>, <code>#message-logs</code>, <code>#voice-logs</code>, <code>#ban-kick-logs</code>, <code>#mute-logs</code>, and <code>#warn-logs</code>).</li>
+      <li><strong>Security Whitelist &amp; Access Data:</strong> User IDs added to a server's trusted Anti-Nuke whitelist and User IDs with timed No-Prefix access (including expiration timestamps).</li>
+      <li><strong>Moderation &amp; Warning Records:</strong> User IDs, Moderator IDs, Server IDs, warning reasons, and timestamps issued via the <code>/warn</code> command.</li>
+      <li><strong>Aggregate Security Counters:</strong> Anonymous numeric totals of blocked nuke attempts, blocked bots, restored channels/roles, and logged audit events.</li>
+    </ul>
+
+    <h2>2. Real-Time Event Processing (Not Stored in Our Database)</h2>
+    <p>To provide live server security and audit logging, Kraxon temporarily processes the following Discord events in memory and forwards them exclusively to your server's private staff log channels:</p>
+    <ul>
+      <li><strong>Deleted &amp; Edited Messages:</strong> Message content, author ID, and channel ID are posted directly to your configured <code>#message-logs</code> channel and are <strong>never</strong> saved to Kraxon's database.</li>
+      <li><strong>Audit Log &amp; Member Events:</strong> Bans, kicks, timeouts, role updates, member joins/leaves, and voice channel joins/leaves/switches are read from Discord's gateway/audit logs and sent only to your server's private log channels.</li>
+    </ul>
+
+    <h2>3. How We Use Information</h2>
+    <ul>
+      <li>Detect and automatically block unauthorized channel deletions, role deletions, mass bans, webhooks, and unapproved bot additions.</li>
+      <li>Automatically restore deleted channels and roles during an Anti-Nuke event.</li>
+      <li>Maintain per-server warning histories and deliver real-time moderation logs to server administrators.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Third Parties</h2>
+    <p>
+      We <strong>never</strong> sell, rent, or share your data with third parties, advertisers, or external analytics networks. All stored data remains strictly inside Kraxon's private database.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion Requests</h2>
+    <ul>
+      <li><strong>Warnings:</strong> Server administrators can delete a user's stored warnings at any time using <code>/clearwarns @user</code>.</li>
+      <li><strong>Server Removal:</strong> Removing Kraxon from a server immediately stops all event processing for that server.</li>
+      <li><strong>Manual Deletion:</strong> Server owners or users may request complete removal of their stored IDs by contacting the Bot Owner via Discord (<code>Muhammad Zain Shahid</code> / Bot Support).</li>
+    </ul>
+
+    <div class="footer">
+      🛡️ Kraxon Security • Built for Discord Server Protection • Not affiliated with Discord Inc.
+    </div>
+  </div>
+</body>
+</html>
